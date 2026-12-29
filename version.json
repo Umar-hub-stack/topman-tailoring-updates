@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.8",
-  "apkUrl": "https://github.com/Umar-hub-stack/topman-tailoring-updates/releases/download/v2.8/TOP-MAN-Tailoring-v2.8.apk",
-  "notes": "ورژن v2.8: نیا اکاؤنٹ بنانے کا آپشن ختم کر کے صرف منظور شدہ نمبر (03478551599) کے لیے محفوظ لاگ اِن سیٹ کیا گیا۔"
+  "versionCode": 11,
+  "versionName": "2.9",
+  "apkUrl": "https://github.com/Umar-hub-stack/topman-tailoring-updates/releases/download/v2.9/TOP-MAN-Tailoring-v2.9.apk",
+  "notes": "ورژن v2.9: ڈیٹا بیک اپ اور ریکوری کا سیکشن دوبارہ شامل (بیک اپ محفوظ کریں / بیک اپ بحال کریں) تاکہ تمام کسٹمرز اور بکنگز کا ڈیٹا ہمیشہ محفوظ رہے۔"
 }
