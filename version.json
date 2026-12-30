@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.11",
-  "apkUrl": "https://github.com/Umar-hub-stack/topman-tailoring-updates/releases/download/v2.11/TOP-MAN-Tailoring-v2.11.apk",
-  "notes": "ورژن v2.11: واٹس ایپ پیغام میں مکمل تفصیلات شامل (تمام 11 پیمائشیں، پتہ، علاقہ، بکنگ اور ڈیلیوری کی تاریخ، اسٹیٹس اور ہدایات)۔"
+    "apkUrl":  "https://github.com/Umar-hub-stack/topman-tailoring-updates/releases/download/v2.12/TOP-MAN-Tailoring-v2.12.apk",
+    "versionCode":  14,
+    "versionName":  "2.12",
+    "notes":  "ورژن v2.12: کسٹمر خود پاس ورڈ تبدیل نہیں کر سکتا — صرف ایڈمن کا دیا گیا پاس ورڈ لاگ ان ہوگا۔"
 }
