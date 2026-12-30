@@ -1,6 +1,9 @@
 {
-    "apkUrl":  "https://github.com/Umar-hub-stack/topman-tailoring-updates/releases/download/v2.12/TOP-MAN-Tailoring-v2.12.apk",
-    "versionCode":  14,
-    "versionName":  "2.12",
-    "notes":  "ورژن v2.12: کسٹمر خود پاس ورڈ تبدیل نہیں کر سکتا — صرف ایڈمن کا دیا گیا پاس ورڈ لاگ ان ہوگا۔"
+    "notes":  "ورژن v2.13: کسٹمر ڈیٹا کا مکمل PDF بیک اپ اور اسی PDF سے بحالی، ساتھ ہی ایڈمن سبسکرپشن کنٹرول شامل۔",
+    "versionName":  "2.13",
+    "expiresAt":  "",
+    "accessMessage":  "",
+    "versionCode":  15,
+    "accessActive":  true,
+    "apkUrl":  "https://github.com/Umar-hub-stack/topman-tailoring-updates/releases/download/v2.13/TOP-MAN-Tailoring-v2.13.apk"
 }
