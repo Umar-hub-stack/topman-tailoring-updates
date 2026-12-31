@@ -1,9 +1,9 @@
 {
-    "notes":  "ورژن v2.13: کسٹمر ڈیٹا کا مکمل PDF بیک اپ اور اسی PDF سے بحالی، ساتھ ہی ایڈمن سبسکرپشن کنٹرول شامل۔",
-    "versionName":  "2.13",
+    "notes":  "ورژن v2.14: آرڈر \u0027تیار شدہ\u0027 کرنے پر کسٹمر کو خودکار واٹس ایپ میسج کھل جاتا ہے تاکہ وہ اپنے کپڑے آ کر وصول کر سکے۔",
+    "versionName":  "2.14",
     "expiresAt":  "",
     "accessMessage":  "",
-    "versionCode":  15,
+    "versionCode":  16,
     "accessActive":  true,
-    "apkUrl":  "https://github.com/Umar-hub-stack/topman-tailoring-updates/releases/download/v2.13/TOP-MAN-Tailoring-v2.13.apk"
+    "apkUrl":  "https://github.com/Umar-hub-stack/topman-tailoring-updates/releases/download/v2.14/TOP-MAN-Tailoring-v2.14.apk"
 }
